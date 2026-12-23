@@ -1,0 +1,143 @@
+{
+  "python": "3.14.10 | packaged by conda-forge | (main, Oct 26 2026, 11:40:34) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "workers": 1,
+  "sources": {
+    "additional_runs.py": "5cd0938a819282272bd509309181265fa3c6b1ba739d299409af8f80ef84e844",
+    "deadline_method.py": "04229bbb2c9855c2015edaf1da35e4cb92e8410e371486d9aade3938300f1245",
+    "mapf.py": "7c1ac018378898a0387d2f657211bef3b8f36a3a9808d61177c3cd90886996d6",
+    "initial_solution.py": "e1915460b3d34c5533d959a358e1e2bb9475978d84d94e98b903f551c311cd0c",
+    "optimized_repair.py": "2f49006ae687f1b7bc86a412254ffd5d5825cdd39b3aebaf46dd1afa3b41968e"
+  },
+  "jobs": [
+    [
+      "room-32-32-4",
+      13,
+      120,
+      0,
+      2,
+      "all"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      120,
+      0,
+      2,
+      "one"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      120,
+      1,
+      2,
+      "one"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      120,
+      1,
+      2,
+      "all"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      120,
+      2,
+      2,
+      "all"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      120,
+      2,
+      2,
+      "one"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      160,
+      0,
+      2,
+      "one"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      160,
+      0,
+      2,
+      "all"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      160,
+      1,
+      2,
+      "all"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      160,
+      1,
+      2,
+      "one"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      160,
+      2,
+      2,
+      "one"
+    ],
+    [
+      "room-32-32-4",
+      13,
+      160,
+      2,
+      2,
+      "all"
+    ],
+    [
+      "room-32-32-4",
+      14,
+      160,
+      0,
+      2,
+      "all"
+    ],
+    [
+      "room-32-32-4",
+      14,
+      160,
+      0,
+      2,
+      "one"
+    ],
+    [
+      "room-32-32-4",
+      14,
+      160,
+      1,
+      2,
+      "one"
+    ],
+    [
+      "room-32-32-4",
+      14,
+      160,
+      1,
+      2,
+      "all"
+    ]
+  ]
+}

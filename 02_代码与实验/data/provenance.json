@@ -1,0 +1,392 @@
+[
+  {
+    "file": "random-32-32-20.map",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map.zip",
+    "sha256": "8c5a83498ab92a2579aeef91c5f42d9ecf9019ef038cf98e623061a15beb6f56"
+  },
+  {
+    "file": "random-32-32-20-random-1.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "c239c49e4afaac2a4ff7ba9d005f56f2081b64055e524cc49918521c9bd58a40"
+  },
+  {
+    "file": "random-32-32-20-random-10.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "b50617ac169ffe42d6979109712a7a376089001dc56bef5dc716a6d678b42ed0"
+  },
+  {
+    "file": "random-32-32-20-random-11.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "2bba1ee2d63dc185106f7206e48a2cf49682c50f7022ce05430888cbcbff779e"
+  },
+  {
+    "file": "random-32-32-20-random-12.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "897aa969684d49e4959ed3a232976950eec4adecd10a4e1d850d05551940edd5"
+  },
+  {
+    "file": "random-32-32-20-random-13.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "13d82e3a67fb3f1321248705e5944de3bd69dc20b5988469519a2eae58580cad"
+  },
+  {
+    "file": "random-32-32-20-random-14.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "9923f6be2f1b9ef2577b054f7bbb7dac1d60682eb1bbd32ca1c9ec9fdb9c75a3"
+  },
+  {
+    "file": "random-32-32-20-random-15.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "70a555c78ef4c9048c871d03745df3830cf22fe1bef87f60e2d5d18f74c59eb4"
+  },
+  {
+    "file": "random-32-32-20-random-16.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "23e4d832be70ab050870f4bdd84b477bca7a93faa73ed8272ed8967b6f6818d2"
+  },
+  {
+    "file": "random-32-32-20-random-17.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "2be0f733b07d7c26a61c402b571266fd54e389978fdad159ed74c2d4b443e817"
+  },
+  {
+    "file": "random-32-32-20-random-18.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "4d8af3a8a2ad0769cf90ecca40067b71d21df584b6d5402fa19ad0471a801419"
+  },
+  {
+    "file": "random-32-32-20-random-19.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "f8d7f413bf868321ad4fc89f9e48fe7115cdfad87754aa77f85a4e516a5eae94"
+  },
+  {
+    "file": "random-32-32-20-random-2.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "005533b1f90d70d552340812a1a4a985a52699a31cde78dee0b756e802d6964e"
+  },
+  {
+    "file": "random-32-32-20-random-20.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "ed848c8c7cc9ca0f1a047657e097d548b4df95905b64f3b630d1136d64e9469e"
+  },
+  {
+    "file": "random-32-32-20-random-21.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "4e0684080f44e2980382aa7a51edeae3261d50f615ed505b5d32e55be4d567d0"
+  },
+  {
+    "file": "random-32-32-20-random-22.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "6a492ed2e5e41fc5c6ef93e09ee1e68151c967b1ff2554beb97fa2f215251d30"
+  },
+  {
+    "file": "random-32-32-20-random-23.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "c688f8f14187425356233ed9bfa55fa00427de8bb6836947b49fc9f5c52c942e"
+  },
+  {
+    "file": "random-32-32-20-random-24.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "32a152c4ad088cef768e2eeb3aabd7b5979cb0e62c3c64fc0086da3b31014d63"
+  },
+  {
+    "file": "random-32-32-20-random-25.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "43c389f337a0e83ed16945b59f51737b26ea76ee6244c72b38e08ff063c5cd74"
+  },
+  {
+    "file": "random-32-32-20-random-3.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "96bff51b6d147608e858d0ea9e600a50c5a40cf0a5f05c225a5a647f884f801f"
+  },
+  {
+    "file": "random-32-32-20-random-4.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "2ad34eca9370c5604ada456d2bb169576915e23296f130eacbd4fdfdd22dc722"
+  },
+  {
+    "file": "random-32-32-20-random-5.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "f12e9808f379001360abb8d1794e6dd1c20126804efd6a57a7743f56b3e58afa"
+  },
+  {
+    "file": "random-32-32-20-random-6.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "31d79fb1c08069fff7b1bf05509dadd41aa3ef74b3647eafed6d87f7832af785"
+  },
+  {
+    "file": "random-32-32-20-random-7.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "83e770d92ff7a42eec137f49fadc55baad44b439657eba36a28b1eebeb11da42"
+  },
+  {
+    "file": "random-32-32-20-random-8.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "453f6a4bfad5ef024b78432f752a7efb56e73c3d1a1d901641df02a8a2e0bed0"
+  },
+  {
+    "file": "random-32-32-20-random-9.scen",
+    "url": "https://movingai.com/benchmarks/mapf/random-32-32-20.map-scen-random.zip",
+    "sha256": "04b437a16016f39f5be0849efce0ff117d98f74e459a5e7fd7cd2a96d716dc6e"
+  },
+  {
+    "file": "room-32-32-4.map",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map.zip",
+    "sha256": "f107fefbf63c7a1a3753e4a033452301a1cdd7043cab7f45e4ed0e7dec1e90a9"
+  },
+  {
+    "file": "room-32-32-4-random-1.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "a7b890d6e18853407bdff49e1f625d6d39080e353fb3cdbcb2ecb6f057c267d4"
+  },
+  {
+    "file": "room-32-32-4-random-10.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "8dc69ca93e2419ce0b8e2e2361e32ff37ead592f07d61cf37a08b71e7e4cc760"
+  },
+  {
+    "file": "room-32-32-4-random-11.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "409c6602c867237674472c277de22db7ccead94d655cb65cd6fff00a353a3781"
+  },
+  {
+    "file": "room-32-32-4-random-12.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "20b7e65d961fb731265bca1862e515cb430d37f9e501f99836b4e664706448dd"
+  },
+  {
+    "file": "room-32-32-4-random-13.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "f5f21dbf063368831326483ac8423adb81c2383a457dc77dde80f742ca5021c3"
+  },
+  {
+    "file": "room-32-32-4-random-14.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "4c12e7ae9ace856686d6f4542be5b990abeaf08d907777ac278440084ab0cc06"
+  },
+  {
+    "file": "room-32-32-4-random-15.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "c9c6e2c59402b2cd59832952e8db311fdb6b56de99c93792c60a1b318abcc92d"
+  },
+  {
+    "file": "room-32-32-4-random-16.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "fea63245aa23921e40f6a1af389fc69503c6a1cc3a1fdcb6ba1b82b94b720610"
+  },
+  {
+    "file": "room-32-32-4-random-17.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "e48b6568cde527120e62608429ab2315f20664c5bd0feb129690d896ad252898"
+  },
+  {
+    "file": "room-32-32-4-random-18.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "f9968833f4a8a3842edc02032e11eaa5f681ae34461f41b9358c4fa2d31b2ca0"
+  },
+  {
+    "file": "room-32-32-4-random-19.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "7a6c19b064ba10bfff20b0834d968157efff16dc2c0eea9c11eaaacf9aead03a"
+  },
+  {
+    "file": "room-32-32-4-random-2.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "04fb777fd103a7a48cc08eaabcee2de03017b03bf55385199d3ff966f7c72d21"
+  },
+  {
+    "file": "room-32-32-4-random-20.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "ba13a50e57b078b6e0a5f48870f75367dfbe8d8e8b41876f83467d97bf25e090"
+  },
+  {
+    "file": "room-32-32-4-random-21.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "54d09861f2f92d9e97179d34ea101b30678ecde0a0174418623d3cfb5a28a172"
+  },
+  {
+    "file": "room-32-32-4-random-22.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "ca58ac28fa85b697210badac46a16d5657c00e41cea5bbe79214c40a1469591d"
+  },
+  {
+    "file": "room-32-32-4-random-23.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "ccf035d5fcbf55c01bea928f9f2bb694f01ac9cc85245582f9382aa733075b91"
+  },
+  {
+    "file": "room-32-32-4-random-24.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "c0fac393a60b488b25e7462132103625b2116df92106543507830834036c69b7"
+  },
+  {
+    "file": "room-32-32-4-random-25.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "036c758b763cbc8bc4ceef74bae187f435b2ff9da25db9f20a6c234f2bc5e643"
+  },
+  {
+    "file": "room-32-32-4-random-3.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "f6c3ef8fe0e06cd6d5b8e2e7da1659f009e7522eb1c2ba44c6ea45c589509312"
+  },
+  {
+    "file": "room-32-32-4-random-4.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "2786334e0bfa1547da382f25b88e726e97e2e9b30c90630080b3ad70b758a34f"
+  },
+  {
+    "file": "room-32-32-4-random-5.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "fcae452258c7f9aa8c62b2735383ee9c8299fec6266393d371abf1645fb4aaf2"
+  },
+  {
+    "file": "room-32-32-4-random-6.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "c48344e5e6c6eff36bef76a13db73621228e0b84640f57a46d5ab3cf8b13828b"
+  },
+  {
+    "file": "room-32-32-4-random-7.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "69466fd527e3ccf528a86b0dde94677a1438916427f94e790c647f280d453ace"
+  },
+  {
+    "file": "room-32-32-4-random-8.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "a5f6e9c2b1160e6752febfdfb8229e2169902e0cc5ad53905e53bcf0ff125845"
+  },
+  {
+    "file": "room-32-32-4-random-9.scen",
+    "url": "https://movingai.com/benchmarks/mapf/room-32-32-4.map-scen-random.zip",
+    "sha256": "29071fca509880bceaba99145df8793904f8b943267a581862db6fd56474522b"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1.map",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map.zip",
+    "sha256": "c8d1b2f24788ed6bd1ccf45065b96b4ce82d65f88c72de750e03e2758637bff0"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-1.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "cc8694ea3b0781781bde18fab744386cecc09a836e7cbf12849728ef07a19868"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-10.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "34456b21f5d1df79f5c6c3aa208846548b5166662621d02b542ef161c1300cfc"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-11.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "689b67404740412707fa2f6ad98859ccddaae6c41d303bc6be855b9f71a6ea73"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-12.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "4122e7f6cf08d4109a6a68e29ce8d5f8560d96137bd24e1ab178016b77cc3fae"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-13.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "50081693c2c949374cd91514571d2cf40756c633c9716dedbfc4b37f1065ae19"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-14.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "22efe0257139401ec605dd24ac026699681658757fc9a7a75410c3f86b0816ff"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-15.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "7b874bfa8a9f41542b3ad6bc4796889958126b842cc3a00c4be603bf5dc0302f"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-16.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "d98e78ee80c15c73e5b8f5b81aa3dd6087e06d718a2ce705bf62f11a36667ed0"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-17.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "e68723c114fa1b1d1c093f3ddec33b3c7cf851c7fc2977887980c4e1ba89784e"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-18.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "3da752a6bc55bb0770bb02d36fd3626959bef26d2e27bad394311f3cf91c3eed"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-19.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "4a4af4d10463ef2470f1d76df79f402bad198ba1fc4e0e2413fb99ab1c8a50c8"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-2.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "18f034a2297b24efccf9d311ae37162c72885c70859eb6a387a312039dcc7055"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-20.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "ecdd9372ce00b5a348de11d7bab0de70c6d59e75370c90f5c1e829473588bca6"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-21.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "10da08599612b12ddfb4464b3b639c361edbc031f6fd8c7b6e13349b16d82d7a"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-22.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "4e1c271d7e0a0df9d906dfe119766c832a720f79d0096154e3605ce40cc8ca87"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-23.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "c0c1bf9b4f21c4ff47c8a4b525e8a6b17169c785b63172259292ce6b08d5ea34"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-24.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "8d4f0f5d504f1e52f96a10d7141db4f7001635be2929f2fed46c005df07b3a45"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-25.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "28b9f4209c3ed1b5825fa05be4718797763ac443dc1a64aba6bf8ea63dca57ab"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-3.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "1dda14bd7c040f68f95fa4a6cbe38c4242e25f36a010316858ba4114bc9cf70e"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-4.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "dea783b3f1eebeb399db71d6cb059077694700824e9c2de1964ffc21a2da1f59"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-5.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "9000c6c43ecade67a1c80978aca8864ab8d3adeaf0c8078861b4f37eebfc40a6"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-6.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "5c9e59ad0273e952048b7538283b5b491805baf7b963b1d31260afb8058b2421"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-7.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "bb3899b86c2de8b360cc9e90d91d5aa372da9f5eff460435f4d0728580c3aa30"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-8.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "aed87b08176c285098985ecee13c6c355423227bc36858af028e25fc0505d9b6"
+  },
+  {
+    "file": "warehouse-10-20-10-2-1-random-9.scen",
+    "url": "https://movingai.com/benchmarks/mapf/warehouse-10-20-10-2-1.map-scen-random.zip",
+    "sha256": "64001d730cd8e7493816951b0d38a97ff719a544d980d3f7cea9c023bb5bc3df"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "purpose": "Enhanced ablation and k sensitivity; mechanism evaluation, no parameter retuning",
+  "construction_seconds": 5,
+  "optimization_seconds": 2,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": [
+    "enhanced",
+    "no_cache",
+    "no_bottleneck",
+    "enhanced_spatial",
+    "fixed_k4",
+    "fixed_k8",
+    "fixed_k16"
+  ],
+  "instances": [
+    {
+      "map": "random-32-32-20",
+      "scenario": 13,
+      "agents": 150
+    },
+    {
+      "map": "random-32-32-20",
+      "scenario": 13,
+      "agents": 250
+    },
+    {
+      "map": "random-32-32-20",
+      "scenario": 14,
+      "agents": 150
+    },
+    {
+      "map": "random-32-32-20",
+      "scenario": 14,
+      "agents": 250
+    },
+    {
+      "map": "room-32-32-4",
+      "scenario": 13,
+      "agents": 120
+    },
+    {
+      "map": "room-32-32-4",
+      "scenario": 13,
+      "agents": 160
+    },
+    {
+      "map": "room-32-32-4",
+      "scenario": 14,
+      "agents": 120
+    },
+    {
+      "map": "room-32-32-4",
+      "scenario": 14,
+      "agents": 160
+    },
+    {
+      "map": "warehouse-10-20-10-2-1",
+      "scenario": 13,
+      "agents": 100
+    },
+    {
+      "map": "warehouse-10-20-10-2-1",
+      "scenario": 13,
+      "agents": 150
+    },
+    {
+      "map": "warehouse-10-20-10-2-1",
+      "scenario": 14,
+      "agents": 100
+    },
+    {
+      "map": "warehouse-10-20-10-2-1",
+      "scenario": 14,
+      "agents": 150
+    }
+  ]
+}

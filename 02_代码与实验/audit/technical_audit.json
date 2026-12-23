@@ -1,0 +1,75 @@
+{
+  "data_files_sha256_verified": 78,
+  "frozen_hashes_verified": 14,
+  "maps": [
+    {
+      "map": "random-32-32-20.map",
+      "width": 32,
+      "height": 32,
+      "free": 819,
+      "blocked": 205,
+      "connected_components": 1,
+      "scenario_files": 25,
+      "records_min": 409,
+      "records_max": 409
+    },
+    {
+      "map": "room-32-32-4.map",
+      "width": 32,
+      "height": 32,
+      "free": 682,
+      "blocked": 342,
+      "connected_components": 1,
+      "scenario_files": 25,
+      "records_min": 341,
+      "records_max": 341
+    },
+    {
+      "map": "warehouse-10-20-10-2-1.map",
+      "width": 161,
+      "height": 63,
+      "free": 5699,
+      "blocked": 4444,
+      "connected_components": 1,
+      "scenario_files": 25,
+      "records_min": 1000,
+      "records_max": 1000
+    }
+  ],
+  "batches": [
+    {
+      "batch": "main_evaluation",
+      "records": 36,
+      "valid_paths": 32,
+      "statuses": {
+        "solved": 32,
+        "timeout": 4
+      },
+      "recomputed_metrics": true,
+      "recomputed_static_lower_bounds": true,
+      "monotone_accepted_quality": true,
+      "max_budget_overrun_seconds": 0.005351799976779148
+    },
+    {
+      "batch": "enhanced_ablation_sensitivity",
+      "records": 252,
+      "valid_paths": 203,
+      "statuses": {
+        "solved": 203,
+        "initial_timeout": 49
+      },
+      "recomputed_metrics": true,
+      "recomputed_static_lower_bounds": true,
+      "monotone_accepted_quality": true,
+      "max_budget_overrun_seconds": 0.005852600006619468
+    }
+  ],
+  "pairing": {
+    "merge_matches": 36,
+    "shared_starts": 36,
+    "failed_starts": 7,
+    "variants_per_start": 7
+  },
+  "external_baselines": "excluded; not supplied",
+  "report_layout": "excluded"
+}

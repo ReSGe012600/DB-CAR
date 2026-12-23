@@ -1,0 +1,22 @@
+{
+  "baseline_src\\lacam_first.py": {
+    "original": "协路MAPF_多机器人路径规划与工期优化/run.py",
+    "sha256": "e97d22211afae279200f936e87ef11ecd8270680c1bd2c4651ffa069fb8008c3"
+  },
+  "baseline_src\\pycam\\dist_table.py": {
+    "original": "MAPF/pylacam-main/src/pycam/dist_table.py",
+    "sha256": "a9c7c8295759392a3a73f5ffb759933f848b5c5a227c7d30f122d4f5289c40bc"
+  },
+  "baseline_src\\pycam\\lacam.py": {
+    "original": "MAPF/pylacam-main/src/pycam/lacam.py",
+    "sha256": "7064f2ee95bce03b525041d8a17462f6275d1cfbbbfe9dd32639422b0ebbaee4"
+  },
+  "baseline_src\\pycam\\mapf_utils.py": {
+    "original": "MAPF/pylacam-main/src/pycam/mapf_utils.py",
+    "sha256": "18edcce212c509e93ece8400979be6652cfc68d350b27ace83091ef80f756674"
+  },
+  "baseline_src\\pycam\\__init__.py": {
+    "original": "MAPF/pylacam-main/src/pycam/__init__.py",
+    "sha256": "0f0e928e62b3bccf5b7234ff8c19cb044a9292111350843b45eef9c3540b5ad8"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "start": "2026-12-19T21:54:07.394663+08:00",
+  "python": "3.14.10",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "system": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "loguru": "0.8.0",
+  "threads": 1,
+  "order": [
+    "dbcar",
+    "lacam",
+    "pibt",
+    "pibt_swap"
+  ],
+  "hashes": {
+    "fair_run.py": "adc66b4327e13c1848c4d3c7850c5b19e585ecff99e1e6a4badae00b72520583",
+    "mapf.py": "7c1ac018378898a0387d2f657211bef3b8f36a3a9808d61177c3cd90886996d6",
+    "initial_solution.py": "e1915460b3d34c5533d959a358e1e2bb9475978d84d94e98b903f551c311cd0c",
+    "deadline_method.py": "04229bbb2c9855c2015edaf1da35e4cb92e8410e371486d9aade3938300f1245",
+    "optimized_repair.py": "2f49006ae687f1b7bc86a412254ffd5d5825cdd39b3aebaf46dd1afa3b41968e",
+    "configs\\unified_50_100.json": "c0227aae443679988b854b31ae2bd2af9e01ddca8782173d42b10050f427976d",
+    "results\\dbcar_compare\\instances.csv": "baded5664e3353193841f056b8b19bfb90304fc2de76340a160e85c4fa5f0b7d",
+    "baseline_src\\app.py": "c7e109b443cfc5bfb743c95f345789bb8cf92f759b85727f68284fb04350691e",
+    "baseline_src\\lacam_first.py": "e97d22211afae279200f936e87ef11ecd8270680c1bd2c4651ffa069fb8008c3",
+    "baseline_src\\pycam\\dist_table.py": "a9c7c8295759392a3a73f5ffb759933f848b5c5a227c7d30f122d4f5289c40bc",
+    "baseline_src\\pycam\\lacam.py": "7064f2ee95bce03b525041d8a17462f6275d1cfbbbfe9dd32639422b0ebbaee4",
+    "baseline_src\\pycam\\mapf_utils.py": "18edcce212c509e93ece8400979be6652cfc68d350b27ace83091ef80f756674",
+    "baseline_src\\pycam\\__init__.py": "0f0e928e62b3bccf5b7234ff8c19cb044a9292111350843b45eef9c3540b5ad8",
+    "data\\random-32-32-20-random-21.scen": "4e0684080f44e2980382aa7a51edeae3261d50f615ed505b5d32e55be4d567d0",
+    "data\\random-32-32-20-random-22.scen": "6a492ed2e5e41fc5c6ef93e09ee1e68151c967b1ff2554beb97fa2f215251d30",
+    "data\\random-32-32-20.map": "8c5a83498ab92a2579aeef91c5f42d9ecf9019ef038cf98e623061a15beb6f56",
+    "data\\room-32-32-4-random-21.scen": "54d09861f2f92d9e97179d34ea101b30678ecde0a0174418623d3cfb5a28a172",
+    "data\\room-32-32-4-random-22.scen": "ca58ac28fa85b697210badac46a16d5657c00e41cea5bbe79214c40a1469591d",
+    "data\\room-32-32-4.map": "f107fefbf63c7a1a3753e4a033452301a1cdd7043cab7f45e4ed0e7dec1e90a9",
+    "data\\warehouse-10-20-10-2-1-random-21.scen": "10da08599612b12ddfb4464b3b639c361edbc031f6fd8c7b6e13349b16d82d7a",
+    "data\\warehouse-10-20-10-2-1-random-22.scen": "4e1c271d7e0a0df9d906dfe119766c832a720f79d0096154e3605ce40cc8ca87",
+    "data\\warehouse-10-20-10-2-1.map": "c8d1b2f24788ed6bd1ccf45065b96b4ce82d65f88c72de750e03e2758637bff0"
+  }
+}

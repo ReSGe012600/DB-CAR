@@ -1,0 +1,13 @@
+{
+  "python": "3.14.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "threads": 1,
+  "sources": {
+    "mapf.py": "7c1ac018378898a0387d2f657211bef3b8f36a3a9808d61177c3cd90886996d6",
+    "run_experiments.py": "b3782ce0c6a469fd5a195ed530345f9dc6d812a5314003bfc119072d354d1576",
+    "deadline_method.py": "04229bbb2c9855c2015edaf1da35e4cb92e8410e371486d9aade3938300f1245",
+    "initial_solution.py": "e1915460b3d34c5533d959a358e1e2bb9475978d84d94e98b903f551c311cd0c",
+    "optimized_repair.py": "2f49006ae687f1b7bc86a412254ffd5d5825cdd39b3aebaf46dd1afa3b41968e"
+  }
+}

@@ -1,0 +1,4 @@
+﻿姓名,学号,实际承担任务（请核实）,对应文件或实验,贡献比例
+,,DB-CAR 建模实现与实验,deadline_method.py / optimized_repair.py / results/fair_local/*_dbcar.json,
+,,LaCAM 基线实现与实验,baseline_src/lacam_first.py / results/fair_local/*_lacam.json,
+,,LaCAM* 基线与 Swap 配置实验,baseline_src/pycam / results/fair_local/*_pibt*.json,
